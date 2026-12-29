@@ -32,20 +32,31 @@
 
 Soy **Nicolás**, Técnico Universitario en Programación y estudiante avanzado de la Licenciatura en Ciencias de la Computación en la Universidad Nacional de San Juan.
 
-Mi enfoque principal está en el desarrollo **Backend**, especialmente con **Laravel y PHP**, aunque cuento con experiencia desarrollando soluciones **Full-Stack** e integrando APIs, servicios externos y automatizaciones.
+Trabajo en **Full Stack y Backend** con PHP, Laravel, Vue.js y Livewire. Participo en las reuniones con clientes, el desarrollo de las aplicaciones y su mantenimiento en producción.
 
 - 🔭 **Experiencia:** Desarrollo de aplicaciones en producción, sistemas de gestión, e-commerce y plataformas SaaS.
 - 🛠️ **Especialidad:** Laravel, PHP, FilamentPHP, APIs REST, Vue.js y bases de datos relacionales.
 - 🤖 **Automatización:** n8n, agentes de IA, WhatsApp Business API, Webhooks y máquinas de estados.
 - 💳 **Integraciones:** Mercado Pago, APIs de terceros, generación de PDFs y notificaciones.
-- 🚀 **DevOps:** Docker, Linux, VPS, Nginx y despliegues en producción.
-- 🎯 **Objetivo:** Seguir creciendo profesionalmente como Backend Laravel o Full-Stack Developer.
+- 🚀 **Despliegues:** Participo en la configuración inicial de los VPS y de Dokploy para desplegar y mantener aplicaciones.
+- 🎯 **Objetivo:** Busco oportunidades de desarrollo Full Stack y Backend.
 
 ---
 
 ## 🚀 Proyectos Destacados
 
-### 🤖 [Blanca Paloma](https://www.blancapalomasrl.com.ar) — Sistema de Gestión + Automatización con IA
+### 🚲 [Bicper San Juan](https://bicpersanjuan.com/) — Tienda de bicicletas y accesorios
+
+> Tienda online donde los clientes pueden consultar el stock, comparar planes de financiación y realizar pedidos.
+
+- **Stack:** PHP, Laravel, Livewire y Filament.
+- Desarrollé el flujo de compra para mostrar recargos, cuotas y el importe total antes de confirmar el pedido.
+- Implementé transacciones y bloqueo de filas para validar el stock ante compras simultáneas.
+- Escribí pruebas unitarias para comprobar que la suma de las cuotas coincida con el importe total.
+
+---
+
+### 🤖 [Blanca Paloma](https://blancapalomasrl.com.ar/) — Sistema de Gestión + Automatización con IA
 
 > Sistema web y plataforma de gestión para una empresa de transporte y turismo.
 
@@ -73,18 +84,13 @@ Mi enfoque principal está en el desarrollo **Backend**, especialmente con **Lar
 - Despliegue y mantenimiento en VPS.
 - Participación en la optimización y evolución continua de la plataforma.
 
-### 🧩 [TurnexApp](https://www.turnexapp.com) — Plataforma SaaS Multi-tenant
+### 🧩 TurnexApp — Plataforma SaaS de reservas (proyecto finalizado)
 
-> Plataforma SaaS para gestión integral de turnos y reservas.
+> Cada negocio administraba sus clientes, servicios y turnos desde su propio subdominio.
 
-- **Stack:** Laravel 12, Vue 3, TypeScript, Inertia.js, FilamentPHP, Tailwind CSS, MySQL.
-- Arquitectura multi-tenant.
-- Reservas online 24/7.
-- Gestión de usuarios, clientes, servicios y reservas.
-- Autenticación, roles y permisos.
-- Suscripciones integradas con Mercado Pago.
-- Subdominios por cliente.
-- Arquitectura modular orientada al crecimiento.
+- **Stack:** Laravel, Vue.js, TypeScript, Inertia.js, Filament y MySQL.
+- Desarrollé las interfaces de reservas y la lógica de disponibilidad según los horarios y turnos de cada negocio.
+- Integré las suscripciones con Mercado Pago en una arquitectura multi-tenant.
 
 ---
 
